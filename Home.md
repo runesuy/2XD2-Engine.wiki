@@ -2,4 +2,9 @@
 
 The wiki offers a detailed guide about this project for users and developers.
 
+**Guides:**
+- **Installation and Setup**
+    - [Using the CMake Template Project](./CMake-template-setup.md)
+    - [Manual CMake Setup](./Manual-CMake-Setup.md)
+
 **The wiki is currently a work in progress.**
