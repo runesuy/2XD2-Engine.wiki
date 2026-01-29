@@ -8,3 +8,4 @@ The wiki offers a detailed guide about this project for users and developers.
     - [Manual CMake Setup](https://github.com/runesuy/2XD2-Engine/wiki/Manual-CMake-Setup)
 
 **The wiki is currently a work in progress.**
+[Class Reference](https://runesuy.github.io/2XD2-Engine/)
