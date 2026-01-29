@@ -5,6 +5,6 @@ The wiki offers a detailed guide about this project for users and developers.
 **Guides:**
 - **Installation and Setup**
     - [Using the CMake Template Project](https://github.com/runesuy/2XD2-Engine/wiki/CMake-template-setup)
-    - [Manual CMake Setup](./Manual-CMake-Setup.md)
+    - [Manual CMake Setup](https://github.com/runesuy/2XD2-Engine/wiki/Manual-CMake-Setup)
 
 **The wiki is currently a work in progress.**
