@@ -8,7 +8,7 @@ The wiki offers a detailed guide about this project for users and developers.
     - [Manual CMake Setup](https://github.com/runesuy/2XD2-Engine/wiki/Manual-CMake-Setup)
 
 **Tutorials:**
-- [Signals](https://github.com/runesuy/2XD2-Engine/wiki/tutorial_signals)
+- [Signals](https://github.com/runesuy/2XD2-Engine/wiki/Tutorial:-Signals)
 
 **The wiki is currently a work in progress.**
 
