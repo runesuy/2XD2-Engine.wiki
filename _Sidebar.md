@@ -4,6 +4,7 @@
 - **Installation and Setup**
     - [Using the CMake Template Project](https://github.com/runesuy/2XD2-Engine/wiki/CMake-template-setup)
     - [Manual CMake Setup](https://github.com/runesuy/2XD2-Engine/wiki/Manual-CMake-Setup)
+    - [2xd-config.json File]()
 
 **Tutorials:**
 - [Making your first game](https://github.com/runesuy/2XD2-Engine/wiki/Tutorial:-Making-your-first-game)
