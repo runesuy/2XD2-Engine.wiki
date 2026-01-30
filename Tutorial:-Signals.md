@@ -1,5 +1,3 @@
-# Signals
-
 A signal, is a very basic, but handy class, effectively implementing the observer pattern.
 It allows to link a function to the signal, that will be called when signal.emit() is called.
 
