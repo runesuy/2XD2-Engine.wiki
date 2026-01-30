@@ -6,6 +6,7 @@
     - [Manual CMake Setup](https://github.com/runesuy/2XD2-Engine/wiki/Manual-CMake-Setup)
 
 **Tutorials:**
+- [Making your first game](https://github.com/runesuy/2XD2-Engine/wiki/Tutorial:-Making-your-first-game)
 - [Signals](https://github.com/runesuy/2XD2-Engine/wiki/Tutorial:-Signals)
 
 [**Class Reference**](https://runesuy.github.io/2XD2-Engine/)
