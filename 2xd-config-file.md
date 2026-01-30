@@ -1,4 +1,3 @@
-# The 2xd-config.json File
 
 **The 2xd-config.json File is mandatory for running projects based on the 2XD2-Engine. It contains essential
 configuration settings that dictate how the engine operates within your project.**
