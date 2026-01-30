@@ -1,4 +1,11 @@
 # 2XD2 Docs
 
-## Getting Started
-- [Setup guide]
+**Guides:**
+- **Installation and Setup**
+    - [Using the CMake Template Project](https://github.com/runesuy/2XD2-Engine/wiki/CMake-template-setup)
+    - [Manual CMake Setup](https://github.com/runesuy/2XD2-Engine/wiki/Manual-CMake-Setup)
+
+**Tutorials:**
+- [Signals](https://github.com/runesuy/2XD2-Engine/wiki/Tutorial:-Signals)
+
+[**Class Reference**](https://runesuy.github.io/2XD2-Engine/)
